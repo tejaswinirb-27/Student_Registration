@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <link rel="stylesheet" href="3style.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Registration Form</h1>
+
+        <form action="process.php" method="POST" id="myForm">
+
+            <label>Name:</label>
+            <input type="text" name="name" id="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" id="email" required>
+
+            <label>Phone:</label>
+            <input type="text" name="phone" id="phone" required>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male" required> Male
+
+            <input type="radio" name="gender" value="Female"> Female
+
+            <label>Course:</label>
+
+            <select name="course" required>
+                <option value="">Select Course</option>
+                <option value="CSE">CSE</option>
+                <option value="ISE">MECH</option>
+                <option value="ECE">ECE</option>
+                <option value="ECE">AI&ML</option>
+                <option value="ECE">CV</option>
+            </select>
+
+            <label>Address:</label>
+            <textarea name="address" required></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </div>
+
+    <script src="3script.js"></script>
+
+</body>
+</html>
